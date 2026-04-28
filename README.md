@@ -17,7 +17,7 @@ Given block-level census data (income, location, house age, occupancy), predict 
 
 ## Live Notebook
 
-[![nbviewer](https://img.shields.io/badge/View-Notebook-blue)](https://nbviewer.org/github/YOUR_USERNAME/random-forest-house-prices/blob/main/notebook.ipynb)
+[![nbviewer](https://img.shields.io/badge/View-Notebook-blue)](https://nbviewer.org/github/shrivastavashashwat111/random-forest-house-prices/blob/main/notebook.ipynb)
 
 ---
 
@@ -96,7 +96,7 @@ Optimised for **R²** with 5-fold cross-validation.
 ## How to Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/random-forest-house-prices.git
+git clone https://github.com/shrivastavashashwat111/random-forest-house-prices.git
 cd random-forest-house-prices
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
